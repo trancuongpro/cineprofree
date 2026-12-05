@@ -1,0 +1,6 @@
+{
+  "name": "CineCut Studio — Dựng Video 4K Chuyên Nghiệp",
+  "description": "Ứng dụng dựng video đa lớp chuyên nghiệp cho PC, iOS và Android, đầy đủ tính năng cắt ghép, chuyển cảnh, tách phông xanh, chỉnh màu, chèn chữ, trộn âm thanh, tối ưu CPU chống nóng máy và xuất video 4K.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
